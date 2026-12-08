@@ -47,9 +47,3 @@ All 50 records have scores and classifications; the tier counts reconcile to 50 
 - FINTRAC, [Reporting suspicious transactions](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/str-dod/str-dod-eng).
 - FINTRAC, [Report suspected sanctions evasion](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/sanctions/sanctions-eng).
 - Global Affairs Canada, [Canadian sanctions FAQ](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/faq.aspx?lang=eng).
-
-## CV description
-
-**Corporate KYC & AML Risk Assessment — Independent Portfolio Project** | December 2026  
-- Developed an Excel-based training model for 50 synthetic corporate clients, with formula-driven risk ratings, escalation rules and a dashboard.  
-- Analyzed five fictional case scenarios covering indirect beneficial ownership, PEP exposure, potential sanctions matches and transaction red flags, using Canadian regulatory guidance.
